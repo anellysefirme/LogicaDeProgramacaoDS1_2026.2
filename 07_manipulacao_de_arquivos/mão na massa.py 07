@@ -1,8 +1,0 @@
-nome_arquivo = "meus_softwares.txt"
-
-with open(nome_arquivo, "a", encoding="utf-8") as arquivo:
-    for i in range(3):
-        software = input(f"Digite o nome do {i + 1}º software: ")
-        arquivo.write(software + "\n")
-
-print("Softwares salvos com sucesso!")
