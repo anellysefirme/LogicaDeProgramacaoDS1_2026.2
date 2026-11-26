@@ -1,0 +1,5 @@
+REGISTRO DE ACESSOS DO LABORATÓRIO
+----------------------------------------
+Turma: DS1 | Entrada: 07:20 | Saída: 17:00
+Turma: ADM1 | Entrada: 06:30 | Saída: 17:00
+Turma: EST1 | Entrada: 07:00 | Saída: 17:00
